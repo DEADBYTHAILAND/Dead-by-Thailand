@@ -1,6 +1,6 @@
 {
 	"Name": "Dead by Thailand",
-	"Version": 1791652114,
+	"Version": 1795691588,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "DEAD BY DAYLIGHT THAILAND",
 	"Tiers": [
@@ -64,6 +64,7 @@
 				"99",
 				"100",
 				"103",
+				"325",
 				"275",
 				"105",
 				"106",
@@ -80,6 +81,7 @@
 				"287",
 				"120",
 				"122",
+				"326",
 				"124",
 				"128",
 				"254",
@@ -106,6 +108,7 @@
 				"159",
 				"163",
 				"244",
+				"321",
 				"168",
 				"283",
 				"171",
@@ -209,6 +212,7 @@
 				"169",
 				"170",
 				"178",
+				"323",
 				"198",
 				"151",
 				"204",
@@ -233,6 +237,7 @@
 			],
 			"KillerIndvPerkBans": [
 				"157",
+				"323",
 				"298"
 			],
 			"SurvivorComboPerkBans": [],
@@ -246,6 +251,7 @@
 		{
 			"Name": "TIER 3",
 			"SurvivorIndvPerkBans": [
+				"324",
 				"9",
 				"21",
 				"246",
@@ -267,7 +273,8 @@
 				"36"
 			],
 			"KillerIndvPerkBans": [
-				"157"
+				"157",
+				"323"
 			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": [
@@ -281,6 +288,7 @@
 			"Name": "TIER 4",
 			"SurvivorIndvPerkBans": [
 				"6",
+				"324",
 				"9",
 				"21",
 				"24",
@@ -323,6 +331,7 @@
 				"1",
 				"6",
 				"8",
+				"324",
 				"9",
 				"21",
 				"23",
@@ -3257,6 +3266,57 @@
 			"Name": "The Judgment",
 			"KillerNotes": "",
 			"IsDisabled": true,
+			"Map": [
+				0
+			],
+			"BalanceTiers": [
+				0
+			],
+			"SurvivorBalanceTiers": [
+				0
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [],
+			"ItemWhitelist": [],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": []
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [],
+			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
 			"Map": [
 				0
 			],
